@@ -20,6 +20,7 @@ updated: 2026-11-29
 - [x] Web: chuột ở màn Chọn Màn + credits/ending
 - [x] Web: fix mất tiếng (default_bus_layout.tres)
 - [x] Tắt logo Godot khi khởi động
+- [x] Git + bộ nhớ dài hạn, push lên GitHub (VietSpeakTTS/gameonline)
 
 ## Next (V1.1)
 - [ ] Thêm khung animation cho hero

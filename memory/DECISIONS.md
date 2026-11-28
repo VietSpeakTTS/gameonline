@@ -21,6 +21,7 @@ updated: 2026-11-29
 | 2026-11-29 | Bỏ emoji (🔒 ✔) → dùng chữ ("ĐÃ KHÓA", "XONG") | Emoji hiện ô vuông lỗi trên web |
 | 2026-11-29 | Khai báo bus trong `default_bus_layout.tres`, không `add_bus()` lúc chạy | Tạo bus lúc chạy làm đồ thị Web Audio thành vòng kín → mất tiếng |
 | 2026-11-29 | Tắt logo Godot (`boot_splash/show_image=false`, nền đen) | Yêu cầu người dùng |
+| 2026-11-29 | Remote `origin` = github.com/VietSpeakTTS/gameonline (**PUBLIC**), nhánh `main` | Người dùng chọn push dù repo public (ngoại lệ quy tắc 8); không bao giờ commit secret |
 
 ---
 Liên quan: [[INDEX]] · [[ARCHITECTURE]] · [[BUGS]]
