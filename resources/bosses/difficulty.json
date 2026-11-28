@@ -1,0 +1,5 @@
+{
+	"easy": {"name": "DỄ", "boss_hp": 0.7, "boss_dmg": 0.55, "cooldown": 1.4, "prepare": 1.5, "move": 0.85, "score": 0.8, "item_interval": 12},
+	"normal": {"name": "THƯỜNG", "boss_hp": 1.0, "boss_dmg": 1.0, "cooldown": 1.0, "prepare": 1.0, "move": 1.0, "score": 1.0, "item_interval": 16},
+	"hard": {"name": "KHÓ", "boss_hp": 1.35, "boss_dmg": 1.35, "cooldown": 0.75, "prepare": 0.75, "move": 1.15, "score": 1.5, "item_interval": 22}
+}

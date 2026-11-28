@@ -1,0 +1,57 @@
+{
+	"hanoi": {
+		"name_vi": "PHỐ CỔ HÀ NỘI", "name_en": "HANOI OLD QUARTER", "boss": "spider_king",
+		"music": "music_hanoi", "ambience": "city", "weather": "dust", "sky": ["#8fc8ff", "#f6e7c8"],
+		"tint": [1.0, 1.0, 1.0],
+		"signs": [
+			{"text": "PHỞ GIA TRUYỀN", "x": 180, "y": 690, "bg": "#b81d24", "fg": "#ffe066"},
+			{"text": "TẠP HÓA", "x": 1520, "y": 700, "bg": "#1d5fb8", "fg": "#ffffff"},
+			{"text": "CÀ PHÊ TRỨNG", "x": 880, "y": 640, "bg": "#5a3a1a", "fg": "#ffd9a0", "small": true}
+		]
+	},
+	"haiphong": {
+		"name_vi": "HẢI PHÒNG RỰC LỬA", "name_en": "HAI PHONG ABLAZE", "boss": "iron_crab",
+		"music": "music_haiphong", "ambience": "wind", "weather": "petals", "sky": ["#ff9a5a", "#ffe0b0"],
+		"tint": [1.04, 0.98, 0.94],
+		"signs": [
+			{"text": "BÁNH ĐA CUA", "x": 220, "y": 700, "bg": "#c0392b", "fg": "#fff3c4"},
+			{"text": "CẢNG HẢI PHÒNG", "x": 1480, "y": 660, "bg": "#16324f", "fg": "#ffd166"}
+		]
+	},
+	"danang": {
+		"name_vi": "ĐÀ NẴNG ĐÊM SẤM SÉT", "name_en": "DA NANG THUNDER NIGHT", "boss": "thunder_shrimp",
+		"music": "music_danang", "ambience": "rain", "weather": "rain", "lightning": true, "sky": ["#0b1030", "#2a3870"],
+		"tint": [0.9, 0.95, 1.1],
+		"signs": [
+			{"text": "MÌ QUẢNG", "x": 200, "y": 700, "bg": "#0f6b5c", "fg": "#c9fff2", "neon": true},
+			{"text": "CẦU RỒNG", "x": 1500, "y": 680, "bg": "#3a1460", "fg": "#ffcf5a", "neon": true}
+		]
+	},
+	"hoian": {
+		"name_vi": "HỘI AN HUYỀN BÍ", "name_en": "MYSTIC HOI AN", "boss": "fortress_snail",
+		"music": "music_hoian", "ambience": "city", "weather": "lanterns", "sky": ["#3a1c4a", "#f2a65a"],
+		"tint": [1.05, 0.97, 0.88],
+		"signs": [
+			{"text": "CAO LẦU", "x": 210, "y": 700, "bg": "#8a1c1c", "fg": "#ffd68a"},
+			{"text": "ĐÈN LỒNG HỘI AN", "x": 1450, "y": 690, "bg": "#d48a1a", "fg": "#3a1000"}
+		]
+	},
+	"saigon": {
+		"name_vi": "SÀI GÒN ĐẠI CHIẾN", "name_en": "SAIGON SHOWDOWN", "boss": "kraken_lord",
+		"music": "music_saigon", "ambience": "rain", "weather": "drizzle", "neon": true, "sky": ["#090418", "#3c1458"],
+		"tint": [0.95, 0.92, 1.1],
+		"signs": [
+			{"text": "BÁNH MÌ SÀI GÒN", "x": 200, "y": 690, "bg": "#ff2d78", "fg": "#ffffff", "neon": true},
+			{"text": "CƠM TẤM", "x": 1540, "y": 700, "bg": "#00b7c7", "fg": "#05121a", "neon": true},
+			{"text": "KARAOKE", "x": 900, "y": 620, "bg": "#7b2cff", "fg": "#fff27a", "neon": true, "small": true}
+		]
+	},
+	"halong": {
+		"name_vi": "VỊNH HẠ LONG TẬN THẾ", "name_en": "HA LONG BAY APOCALYPSE", "boss": "monster_emperor",
+		"music": "music_halong", "ambience": "waves", "weather": "storm", "lightning": true, "sky": ["#10141c", "#3c4658"],
+		"tint": [0.92, 0.95, 1.05],
+		"signs": [
+			{"text": "VỊNH HẠ LONG", "x": 1480, "y": 690, "bg": "#0d3b4f", "fg": "#9ff3ff"}
+		]
+	}
+}

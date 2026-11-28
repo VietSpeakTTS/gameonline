@@ -1,0 +1,47 @@
+SIÊU NHÂN TÓC VÀNG - ĐẠI CHIẾN QUÁI VẬT  (Golden Hero - Monster War) V1.0
+======================================================================
+
+CÁCH CHẠY
+  Nhấp đúp GoldenHero.exe. Không cần cài đặt, không cần Internet.
+  (GoldenHero.console.exe = bản kèm cửa sổ log, dùng khi báo lỗi.)
+
+ĐIỀU KHIỂN (bàn phím – đổi phím được trong CÀI ĐẶT)
+  ← →        Trượt patin trái / phải
+  ↑          Nhảy
+  ↓          Cúi người & PHÒNG THỦ (đỡ đòn phía trước, chỉ mất 15% máu)
+  SPACE      Đấm → Đấm → Đá → Đá xoáy (combo 4 đòn)
+             ↓ + SPACE: đá thấp    ·  Trên không: phi cước
+             Khi cầm súng: giữ SPACE để bắn
+  X          Chưởng năng lượng
+  ESC        Tạm dừng       F11   Toàn màn hình
+
+  Gamepad: D-pad / cần analog = di chuyển · A = SPACE · B = X · Start = tạm dừng
+
+TUYỆT CHIÊU (tốn thanh NĂNG LƯỢNG màu xanh)
+  X (bấm nhanh)       Cầu năng lượng
+  Giữ X rồi thả       Rồng Vàng Chưởng (tia chưởng lớn)
+  → + X               Hỏa Long (rồng lửa uốn lượn)
+  ← + X               Bom Mặt Trời (quả cầu khổng lồ, nổ nhiều lớp)
+  ↑ + X               Bão Sấm Sét (sét đánh vào boss)
+  ↓ + X               Sóng Chấn Địa (đẩy lùi boss)
+  Giữ X thật lâu      Thức Tỉnh Hoàng Kim (biến hình: nhanh hơn, mạnh hơn 12 giây)
+  SPACE + X           HỦY DIỆT TỐI THƯỢNG – khi thanh ULTIMATE đầy
+
+  Thanh ULTIMATE đầy dần khi bạn gây sát thương và khi bị đánh.
+
+MẸO
+  • Boss luôn báo trước: dấu "!" trên đầu và vùng đỏ nhấp nháy dưới đất.
+  • Sau đòn lớn boss bị hở – phản công để gây thêm sát thương (ĐIỂM YẾU!).
+  • Đánh dồn dập làm boss CHOÁNG – nhận thêm 50% sát thương.
+  • Sóng xung kích sát đất, xoay vỏ, xúc tu quét: hãy NHẢY qua.
+  • Cua Thiết Giáp bật giáp thép → dùng chưởng hoặc chờ hết giáp.
+  • Ốc Sên Pháo Đài chỉ lộ điểm yếu khi bắn pháo / laser.
+  • Vật phẩm rơi bằng dù: hồi máu, năng lượng, tăng tốc, khiên, sức mạnh, điểm.
+
+CHẾ ĐỘ
+  Cốt truyện: 6 màn – Hà Nội, Hải Phòng, Đà Nẵng, Hội An, Sài Gòn, Hạ Long.
+  Luyện tập: chọn màn đã mở, không thể thua, năng lượng hồi nhanh.
+  Boss Rush: mở sau khi phá đảo – đánh liên tục 6 boss.
+  Độ khó: Dễ / Thường / Khó (CHỌN MÀN: phím ↓, hoặc CÀI ĐẶT).
+
+Dữ liệu lưu tại: %APPDATA%\Godot\app_userdata\Golden Hero - Monster War\

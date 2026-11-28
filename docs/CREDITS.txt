@@ -1,0 +1,14 @@
+GOLDEN HERO - MONSTER WAR V1.0 - CREDITS
+
+Game design & programming : Interstellar team with Claude Code (Anthropic)
+Engine                    : Godot Engine 4.7 (MIT License) - godotengine.org
+Art                       : Generated with the OpenAI Images API (gpt-image-1.5),
+                            processed into pixel art with Python/Pillow.
+                            VFX: procedural shaders & particles in Godot.
+Music & sound             : Original chiptune, synthesized procedurally in Python.
+Fonts                     : Bungee by David Jonathan Ross - SIL Open Font License 1.1
+                            Be Vietnam Pro by Lâm Bảo, Tony Le, ViệtAnh Nguyễn - SIL OFL 1.1
+                            Noto Sans Math (arrow glyph fallback) by Google - SIL OFL 1.1
+                            (license texts: Bungee-OFL.txt, BeVietnamPro-OFL.txt, NotoSansMath-OFL.txt)
+
+All characters, monsters and story are original works of fiction.

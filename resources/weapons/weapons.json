@@ -1,0 +1,18 @@
+{
+	"weapons": {
+		"blaster": {"name": "BLASTER", "damage": 18, "rate": 5.0, "ammo": 30, "range": 900, "speed": 1400, "radius": 14, "visual": "orb", "color": [3.0, 2.6, 0.8], "impact": "spark", "effect": "", "sfx": "blaster", "weight": 30},
+		"laser_gun": {"name": "LASER GUN", "damage": 9, "rate": 12.0, "ammo": 60, "range": 1400, "speed": 2600, "radius": 9, "visual": "bolt", "color": [4.0, 0.8, 0.8], "impact": "spark", "effect": "pierce", "pierce": true, "sfx": "laser_gun", "weight": 25},
+		"electric_gun": {"name": "ELECTRIC GUN", "damage": 16, "rate": 4.0, "ammo": 25, "range": 700, "speed": 1100, "radius": 16, "visual": "bolt", "color": [1.5, 3.0, 4.5], "impact": "electric", "effect": "shock", "poise": 10, "sfx": "electric_gun", "weight": 20},
+		"ice_gun": {"name": "ICE GUN", "damage": 12, "rate": 4.0, "ammo": 25, "range": 900, "speed": 1000, "radius": 14, "visual": "shard", "color": [1.6, 2.6, 3.6], "impact": "ice", "effect": "slow", "slow": 2.0, "sfx": "ice_gun", "weight": 20},
+		"plasma_cannon": {"name": "PLASMA CANNON", "damage": 45, "rate": 1.2, "ammo": 10, "range": 1200, "speed": 900, "radius": 26, "visual": "orb", "color": [2.8, 1.0, 4.0], "impact": "explosion", "impact_size": 0.7, "aoe": 120, "effect": "explode", "sfx": "plasma_cannon", "weight": 12},
+		"golden_cannon": {"name": "GOLDEN CANNON", "damage": 80, "rate": 0.8, "ammo": 6, "range": 1600, "speed": 1300, "radius": 34, "visual": "bomb", "color": [4.0, 3.0, 0.9], "impact": "explosion", "impact_size": 1.1, "aoe": 160, "effect": "explode", "sfx": "golden_cannon", "weight": 5}
+	},
+	"items": {
+		"heal": {"name": "HỒI MÁU", "value": 250, "weight": 30},
+		"energy": {"name": "NĂNG LƯỢNG", "value": 50, "weight": 25},
+		"speed": {"name": "TĂNG TỐC", "value": 1.4, "duration": 8, "weight": 12},
+		"shield": {"name": "KHIÊN", "value": 300, "duration": 10, "weight": 12},
+		"damage": {"name": "SỨC MẠNH", "value": 1.5, "duration": 10, "weight": 12},
+		"score": {"name": "ĐIỂM THƯỞNG", "value": 2000, "weight": 15}
+	}
+}

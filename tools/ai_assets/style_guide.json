@@ -1,0 +1,14 @@
+{
+  "_comment": "Shared prompt blocks. Final prompt = subject (from asset_manifest.json, {HERO} expanded) + [reference_edit if depends_on] + kind suffix ({n} = frame count) + global_style.",
+  "global_style": "Art style: premium HD 16-bit Japanese arcade fighting game pixel art, crisp hand-crafted pixels, strong readable silhouette, vibrant cinematic colors, dramatic rim lighting, bold dark outline, side view. No text, no watermark, no logos. Family-friendly, not gory.",
+  "hero": "GOLDEN HERO: an original young superhero, spiky upswept bright golden-blond hair, youthful determined face, athletic agile build, blue bodysuit with yellow chest emblem and red accents/scarf, red fighting gloves, high-tech roller skates with glowing golden wheels",
+  "reference_edit": "Use the attached reference image as the exact character design: keep the identical face, hair, costume colors, chest emblem, gloves, scarf and roller skates. Only the poses and layout change as described.",
+  "suffixes": {
+    "single_sprite": "Single full-body character centered on a fully transparent background with generous empty margin, whole body visible including the skates, no ground, no cast shadow, no frame, no labels.",
+    "reference_sheet": "Character model sheet on a fully transparent background, all views at the same scale in one horizontal row with clear empty gaps between them, no ground, no shadows, no labels, no numbers, no grid lines.",
+    "sprite_sheet": "Sprite sheet on a fully transparent background: EXACTLY {n} full-body poses of the same character arranged in ONE horizontal row from left to right, evenly spaced with clear empty transparent gaps between poses (poses must not touch or overlap). Every pose at the same scale, all facing right, feet resting on one common invisible horizontal baseline, whole body visible with margin, no ground, no cast shadows, no frames, no grid lines, no labels, no numbers.",
+    "icon_sheet": "Icon sheet on a fully transparent background: EXACTLY {n} separate game icons in ONE horizontal row from left to right, evenly spaced with clear empty gaps (icons must not touch), each icon about the same size and fully visible, no labels, no numbers, no frames, no background shapes.",
+    "background": "Wide side-view 2D fighting-game stage background filling the entire image edge to edge, layered depth (foreground, midground, far background), a flat street running horizontally across the bottom ~22% of the image as the fighting floor, completely empty of characters, people and creatures, no readable text anywhere (shop signs blank or abstract shapes).",
+    "key_art": "Cinematic full-screen landscape key art illustration filling the entire image edge to edge, no text, no logo, no letters, no watermark."
+  }
+}

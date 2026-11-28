@@ -1,0 +1,8 @@
+V1.0 (2026-11-29)
+- First release: Story mode (6 stages / 6 bosses), Practice, Boss Rush, 3 difficulties.
+- Golden Hero: skating movement, 4-hit combo, block, 8 special skills incl. Ultimate cinematic.
+- 6 weapons + 6 items, combo system (GOOD! ... LEGENDARY!), score & ranks.
+- Boss FSM with telegraphs, punish windows, poise/stun, enrage, 3-phase final boss.
+- VFX: hit stop, slow motion, shake, zoom, screen shockwave, chromatic aberration,
+  heat haze, speed lines, beams, lightning, explosions, afterimages, 2D glow.
+- Vietnamese UI with full diacritics, settings (display/audio/controls), save data.

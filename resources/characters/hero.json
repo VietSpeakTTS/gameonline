@@ -1,0 +1,26 @@
+{
+	"name": "GOLDEN HERO",
+	"name_vi": "SIÊU NHÂN TÓC VÀNG",
+	"hp": 1000,
+	"energy_max": 100,
+	"energy_regen": 5,
+	"ultimate_max": 100,
+	"attack": 1.0,
+	"defense": 1.0,
+	"speed": 560,
+	"accel": 3200,
+	"friction": 1800,
+	"jump": 1200,
+	"gravity": 2800,
+	"crit_chance": 0.12,
+	"crit_mult": 1.6,
+	"combo_window": 0.4,
+	"melee": [
+		{"id": "punch1", "anim": "punch", "damage": 40, "startup": 0.06, "active": 0.08, "recovery": 0.13, "box": [20, -240, 150, 80], "knockback": [140, 0], "hitstun": 0.25, "hitstop": 3, "poise": 8},
+		{"id": "punch2", "anim": "punch", "damage": 45, "startup": 0.06, "active": 0.08, "recovery": 0.14, "box": [20, -230, 160, 80], "knockback": [160, 0], "hitstun": 0.25, "hitstop": 3, "poise": 8},
+		{"id": "kick1", "anim": "kick", "damage": 60, "startup": 0.09, "active": 0.09, "recovery": 0.17, "box": [10, -190, 190, 90], "knockback": [240, 0], "hitstun": 0.3, "hitstop": 4, "poise": 12},
+		{"id": "kick2", "anim": "kick", "damage": 85, "startup": 0.12, "active": 0.1, "recovery": 0.28, "box": [10, -250, 200, 130], "knockback": [560, -200], "hitstun": 0.4, "hitstop": 7, "poise": 25, "heavy": true}
+	],
+	"low_kick": {"id": "low_kick", "anim": "kick", "damage": 45, "startup": 0.07, "active": 0.08, "recovery": 0.16, "box": [10, -100, 190, 80], "knockback": [180, 0], "hitstun": 0.25, "hitstop": 3, "poise": 10},
+	"air_kick": {"id": "air_kick", "anim": "kick", "damage": 65, "startup": 0.06, "active": 0.18, "recovery": 0.12, "box": [0, -200, 180, 140], "knockback": [300, 0], "hitstun": 0.3, "hitstop": 4, "poise": 14}
+}

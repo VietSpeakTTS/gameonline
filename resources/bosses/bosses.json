@@ -1,0 +1,13 @@
+{
+	"spider_king": {"name": "SPIDER KING", "name_vi": "NHỆN MA VƯƠNG", "hp": 2400, "speed": 230, "hurtbox": [300, 330], "body": [220, 150], "poise": 170, "pref_range": [320, 700], "enrage_at": 0.3, "color": [2.2, 1.0, 3.2], "intro_vi": "Kẻ thống trị mạng nhện phố cổ"},
+	"iron_crab": {"name": "IRON CRAB", "name_vi": "CUA THIẾT GIÁP", "hp": 3000, "speed": 170, "hurtbox": [420, 380], "body": [300, 160], "poise": 230, "pref_range": [200, 520], "enrage_at": 0.3, "color": [3.0, 1.5, 0.5], "intro_vi": "Pháo đài thép của cảng biển"},
+	"thunder_shrimp": {"name": "THUNDER SHRIMP", "name_vi": "TÔM SÁT THỦ", "hp": 2600, "speed": 380, "hurtbox": [240, 430], "body": [180, 160], "poise": 150, "pref_range": [260, 620], "enrage_at": 0.3, "color": [1.5, 3.0, 4.5], "intro_vi": "Sát thủ tia chớp đêm giông"},
+	"fortress_snail": {"name": "FORTRESS SNAIL", "name_vi": "ỐC SÊN PHÁO ĐÀI", "hp": 3300, "speed": 95, "hurtbox": [440, 440], "body": [320, 160], "poise": 270, "pref_range": [420, 900], "enrage_at": 0.3, "color": [1.4, 2.6, 0.8], "intro_vi": "Pháo đài di động phố đèn lồng"},
+	"kraken_lord": {"name": "KRAKEN LORD", "name_vi": "MỰC QUỶ TÁM TAY", "hp": 3700, "speed": 150, "hurtbox": [360, 520], "body": [260, 160], "poise": 250, "pref_range": [360, 820], "enrage_at": 0.3, "color": [2.6, 0.8, 3.6], "intro_vi": "Chúa tể xúc tu Sài Gòn"},
+	"monster_emperor": {"name": "MONSTER EMPEROR", "name_vi": "HOÀNG ĐẾ QUÁI VẬT", "hp": 6000, "speed": 210, "hurtbox": [400, 580], "body": [280, 160], "poise": 320, "pref_range": [260, 680], "phases": [0.66, 0.33], "color": [4.0, 2.2, 0.6], "intro_vi": "Kẻ thống lĩnh toàn bộ quái vật"},
+	"minions": {
+		"spider": {"hp": 60, "speed": 300, "damage": 40, "texture": "res://assets/bosses/minions/spider.png", "scale": 2.0},
+		"squid": {"hp": 80, "speed": 200, "damage": 35, "texture": "res://assets/bosses/minions/squid.png", "scale": 2.0, "shoots": true},
+		"crab": {"hp": 100, "speed": 220, "damage": 45, "texture": "res://assets/bosses/minions/crab.png", "scale": 2.0}
+	}
+}

@@ -1,0 +1,16 @@
+.env
+.godot/
+builds/
+tools/ai_assets/cache/
+tools/ai_assets/generation_log.jsonl
+tools/ai_assets/_test/
+tools/ai_assets/__pycache__/
+*.tmp
+.env.*
+!.env.example
+*.key
+*.pem
+secrets*
+# Obsidian: keep notes, ignore per-user UI state
+.obsidian/workspace*.json
+.obsidian/cache

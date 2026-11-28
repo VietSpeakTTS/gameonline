@@ -1,0 +1,1089 @@
+{
+  "_comment": "Asset list for generate_assets.py / process_sprites.py. prompt = subject only; style_guide.json is appended at build time. model=null -> default (env OPENAI_IMAGE_MODEL or gpt-image-1.5). depends_on = id whose raw image is sent as reference via images.edit.",
+  "version": 1,
+  "defaults": {
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "output_format": "png"
+  },
+  "processing": {
+    "outline_color": [
+      24,
+      16,
+      36
+    ],
+    "alpha_threshold": 128,
+    "hero": {
+      "canvas": 192,
+      "baseline_y": 188,
+      "anchor_x": 96,
+      "target_height": 96,
+      "scale_sheet": "hero_sheet_move",
+      "scale_frame": "idle_0",
+      "colors": 24,
+      "center_frames": [
+        "knockdown_0"
+      ]
+    },
+    "boss": {
+      "canvas": 256,
+      "baseline_y": 250,
+      "anchor_x": 128,
+      "colors": 32
+    },
+    "icon": {
+      "size": 32,
+      "colors": 16
+    },
+    "avatar": {
+      "size": 96,
+      "colors": 24
+    },
+    "background": {
+      "size": [
+        1920,
+        1080
+      ],
+      "colors": 64
+    }
+  },
+  "assets": [
+    {
+      "id": "hero_concept",
+      "kind": "concept",
+      "prompt": "{HERO}. Single full-body character concept, side view facing right, confident fighting stance on roller skates, fists raised in guard.",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "model": null,
+      "depends_on": null,
+      "group": "hero",
+      "outputs": [
+        {
+          "path": "assets/ui/hero_avatar.png",
+          "role": "avatar",
+          "size": [
+            96,
+            96
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hero_reference",
+      "kind": "reference",
+      "prompt": "{HERO}. Character reference turnaround of this exact hero, four views left to right: 1) full-body front view, 2) full-body side view facing right, 3) full-body back view, 4) close-up of the face and hair. Same design and colors in every view, neutral standing pose.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "model": null,
+      "depends_on": "hero_concept",
+      "group": "hero",
+      "outputs": []
+    },
+    {
+      "id": "hero_sheet_move",
+      "kind": "sheet",
+      "prompt": "{HERO}. Same character in exactly 4 animation poses, left to right: 1) guard stance, fists up, breathing in; 2) same guard stance breathing out, shoulders slightly lower; 3) skating forward, leaning in, pushing off with the back skate; 4) skating forward, pushing off with the other skate, arms swinging.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "model": null,
+      "depends_on": "hero_reference",
+      "group": "hero",
+      "frames": [
+        "idle_0",
+        "idle_1",
+        "skate_0",
+        "skate_1"
+      ],
+      "outputs": [
+        {
+          "path": "assets/characters/hero/idle_0.png",
+          "role": "hero_frame",
+          "frame": "idle_0",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "path": "assets/characters/hero/idle_1.png",
+          "role": "hero_frame",
+          "frame": "idle_1",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "path": "assets/characters/hero/skate_0.png",
+          "role": "hero_frame",
+          "frame": "skate_0",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "path": "assets/characters/hero/skate_1.png",
+          "role": "hero_frame",
+          "frame": "skate_1",
+          "size": [
+            128,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hero_sheet_air",
+      "kind": "sheet",
+      "prompt": "{HERO}. Same character in exactly 4 animation poses, left to right: 1) jumping upward, knees tucked, one fist raised; 2) falling down, legs extending to land, arms out for balance; 3) low crouch with guard up; 4) standing block, forearms crossed in front of the face.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "model": null,
+      "depends_on": "hero_reference",
+      "group": "hero",
+      "frames": [
+        "jump_0",
+        "fall_0",
+        "crouch_0",
+        "block_0"
+      ],
+      "outputs": [
+        {
+          "path": "assets/characters/hero/jump_0.png",
+          "role": "hero_frame",
+          "frame": "jump_0",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "path": "assets/characters/hero/fall_0.png",
+          "role": "hero_frame",
+          "frame": "fall_0",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "path": "assets/characters/hero/crouch_0.png",
+          "role": "hero_frame",
+          "frame": "crouch_0",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "path": "assets/characters/hero/block_0.png",
+          "role": "hero_frame",
+          "frame": "block_0",
+          "size": [
+            128,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hero_sheet_strike",
+      "kind": "sheet",
+      "prompt": "{HERO}. Same character in exactly 4 animation poses, left to right: 1) punch wind-up, fist pulled back; 2) punch at full extension, arm straight forward; 3) kick wind-up, knee raised; 4) high kick at full extension, skate leg straight forward.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "model": null,
+      "depends_on": "hero_reference",
+      "group": "hero",
+      "frames": [
+        "punch_0",
+        "punch_1",
+        "kick_0",
+        "kick_1"
+      ],
+      "outputs": [
+        {
+          "path": "assets/characters/hero/punch_0.png",
+          "role": "hero_frame",
+          "frame": "punch_0",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "path": "assets/characters/hero/punch_1.png",
+          "role": "hero_frame",
+          "frame": "punch_1",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "path": "assets/characters/hero/kick_0.png",
+          "role": "hero_frame",
+          "frame": "kick_0",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "path": "assets/characters/hero/kick_1.png",
+          "role": "hero_frame",
+          "frame": "kick_1",
+          "size": [
+            128,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hero_sheet_power",
+      "kind": "sheet",
+      "prompt": "{HERO}. Same character in exactly 4 animation poses, left to right: 1) aiming a compact sci-fi blaster forward with both hands; 2) crouched, gathering glowing golden energy in cupped hands at the hip; 3) both palms thrust forward releasing a golden energy blast; 4) dramatic power pose, arms raised, blazing golden aura around the body.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "model": null,
+      "depends_on": "hero_reference",
+      "group": "hero",
+      "frames": [
+        "shoot_0",
+        "charge_0",
+        "energy_0",
+        "ultimate_0"
+      ],
+      "outputs": [
+        {
+          "path": "assets/characters/hero/shoot_0.png",
+          "role": "hero_frame",
+          "frame": "shoot_0",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "path": "assets/characters/hero/charge_0.png",
+          "role": "hero_frame",
+          "frame": "charge_0",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "path": "assets/characters/hero/energy_0.png",
+          "role": "hero_frame",
+          "frame": "energy_0",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "path": "assets/characters/hero/ultimate_0.png",
+          "role": "hero_frame",
+          "frame": "ultimate_0",
+          "size": [
+            128,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hero_sheet_state",
+      "kind": "sheet",
+      "prompt": "{HERO}. Same character in exactly 4 animation poses, left to right: 1) recoiling backward from a hit, wincing; 2) lying flat on his back on the ground, dazed; 3) triumphant victory pose, one fist raised high; 4) kneeling on one knee, exhausted, head down.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "model": null,
+      "depends_on": "hero_reference",
+      "group": "hero",
+      "frames": [
+        "hit_0",
+        "knockdown_0",
+        "victory_0",
+        "defeat_0"
+      ],
+      "outputs": [
+        {
+          "path": "assets/characters/hero/hit_0.png",
+          "role": "hero_frame",
+          "frame": "hit_0",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "path": "assets/characters/hero/knockdown_0.png",
+          "role": "hero_frame",
+          "frame": "knockdown_0",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "path": "assets/characters/hero/victory_0.png",
+          "role": "hero_frame",
+          "frame": "victory_0",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "path": "assets/characters/hero/defeat_0.png",
+          "role": "hero_frame",
+          "frame": "defeat_0",
+          "size": [
+            128,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spider_king",
+      "kind": "sheet",
+      "prompt": "Boss monster: a giant purple spider king with a golden crown, many glowing red eyes and silky web strands hanging from its legs. A giant, menacing-but-fun cartoon arcade boss, not gory. Same monster in exactly 4 poses, left to right: 1) menacing idle stance; 2) rearing up and lunging forward with front legs and fangs bared; 3) recoiling in pain, eyes squeezed, comedic; 4) spraying a wide net of web forward from its mouth.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "model": null,
+      "depends_on": null,
+      "group": "boss",
+      "boss_id": "spider_king",
+      "target_height": 150,
+      "frames": [
+        "idle",
+        "attack",
+        "hurt",
+        "special"
+      ],
+      "outputs": [
+        {
+          "path": "assets/bosses/spider_king/idle.png",
+          "role": "boss_frame",
+          "frame": "idle",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/spider_king/attack.png",
+          "role": "boss_frame",
+          "frame": "attack",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/spider_king/hurt.png",
+          "role": "boss_frame",
+          "frame": "hurt",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/spider_king/special.png",
+          "role": "boss_frame",
+          "frame": "special",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/spider_king/avatar.png",
+          "role": "avatar",
+          "size": [
+            96,
+            96
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iron_crab",
+      "kind": "sheet",
+      "prompt": "Boss monster: a huge armored steel-plated crab with giant hydraulic claws, rivets, and a glowing orange weak-point core on its belly. A giant, menacing-but-fun cartoon arcade boss, not gory. Same monster in exactly 4 poses, left to right: 1) menacing idle stance; 2) slamming one giant hydraulic claw forward; 3) recoiling in pain, eyes squeezed, comedic; 4) raising both claws high as the orange belly core blazes with energy.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "model": null,
+      "depends_on": null,
+      "group": "boss",
+      "boss_id": "iron_crab",
+      "target_height": 160,
+      "frames": [
+        "idle",
+        "attack",
+        "hurt",
+        "special"
+      ],
+      "outputs": [
+        {
+          "path": "assets/bosses/iron_crab/idle.png",
+          "role": "boss_frame",
+          "frame": "idle",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/iron_crab/attack.png",
+          "role": "boss_frame",
+          "frame": "attack",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/iron_crab/hurt.png",
+          "role": "boss_frame",
+          "frame": "hurt",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/iron_crab/special.png",
+          "role": "boss_frame",
+          "frame": "special",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/iron_crab/avatar.png",
+          "role": "avatar",
+          "size": [
+            96,
+            96
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thunder_shrimp",
+      "kind": "sheet",
+      "prompt": "Boss monster: a sleek cyan-and-pink mantis-shrimp assassin crackling with electricity, in a ninja-like stance. A giant, menacing-but-fun cartoon arcade boss, not gory. Same monster in exactly 4 poses, left to right: 1) menacing idle stance; 2) lightning-fast strike with its club-like forelimbs; 3) recoiling in pain, eyes squeezed, comedic; 4) dashing forward wrapped in a crackling electric aura.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "model": null,
+      "depends_on": null,
+      "group": "boss",
+      "boss_id": "thunder_shrimp",
+      "target_height": 170,
+      "frames": [
+        "idle",
+        "attack",
+        "hurt",
+        "special"
+      ],
+      "outputs": [
+        {
+          "path": "assets/bosses/thunder_shrimp/idle.png",
+          "role": "boss_frame",
+          "frame": "idle",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/thunder_shrimp/attack.png",
+          "role": "boss_frame",
+          "frame": "attack",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/thunder_shrimp/hurt.png",
+          "role": "boss_frame",
+          "frame": "hurt",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/thunder_shrimp/special.png",
+          "role": "boss_frame",
+          "frame": "special",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/thunder_shrimp/avatar.png",
+          "role": "avatar",
+          "size": [
+            96,
+            96
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fortress_snail",
+      "kind": "sheet",
+      "prompt": "Boss monster: a gigantic snail whose shell is a stone fortress with cannon turrets, with a mossy green body. A giant, menacing-but-fun cartoon arcade boss, not gory. Same monster in exactly 4 poses, left to right: 1) menacing idle stance; 2) shell cannon turrets firing forward with muzzle flashes; 3) recoiling in pain, eyes squeezed, comedic; 4) withdrawn into its fortress shell, all turrets glowing and spinning.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "model": null,
+      "depends_on": null,
+      "group": "boss",
+      "boss_id": "fortress_snail",
+      "target_height": 180,
+      "frames": [
+        "idle",
+        "attack",
+        "hurt",
+        "special"
+      ],
+      "outputs": [
+        {
+          "path": "assets/bosses/fortress_snail/idle.png",
+          "role": "boss_frame",
+          "frame": "idle",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/fortress_snail/attack.png",
+          "role": "boss_frame",
+          "frame": "attack",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/fortress_snail/hurt.png",
+          "role": "boss_frame",
+          "frame": "hurt",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/fortress_snail/special.png",
+          "role": "boss_frame",
+          "frame": "special",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/fortress_snail/avatar.png",
+          "role": "avatar",
+          "size": [
+            96,
+            96
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken_lord",
+      "kind": "sheet",
+      "prompt": "Boss monster: a dark purple octopus/squid lord with 8 tentacles, glowing violet eyes and a pirate-like crown. A giant, menacing-but-fun cartoon arcade boss, not gory. Same monster in exactly 4 poses, left to right: 1) menacing idle stance; 2) lashing two tentacles forward like whips; 3) recoiling in pain, eyes squeezed, comedic; 4) rising up with all tentacles spread, swirling violet water vortex around it.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "model": null,
+      "depends_on": null,
+      "group": "boss",
+      "boss_id": "kraken_lord",
+      "target_height": 200,
+      "frames": [
+        "idle",
+        "attack",
+        "hurt",
+        "special"
+      ],
+      "outputs": [
+        {
+          "path": "assets/bosses/kraken_lord/idle.png",
+          "role": "boss_frame",
+          "frame": "idle",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/kraken_lord/attack.png",
+          "role": "boss_frame",
+          "frame": "attack",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/kraken_lord/hurt.png",
+          "role": "boss_frame",
+          "frame": "hurt",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/kraken_lord/special.png",
+          "role": "boss_frame",
+          "frame": "special",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/kraken_lord/avatar.png",
+          "role": "avatar",
+          "size": [
+            96,
+            96
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monster_emperor",
+      "kind": "sheet",
+      "prompt": "Boss monster: a towering final boss: an armored sea-monster emperor combining crab claws, squid tentacles and spider legs, dark gold armor and a flowing cape, glowing red-gold eyes. A giant, menacing-but-fun cartoon arcade boss, not gory. Same monster in exactly 4 poses, left to right: 1) menacing idle stance; 2) swinging a giant crab claw forward while tentacles lash out; 3) recoiling in pain, eyes squeezed, comedic; 4) arms and claws raised, red-gold energy storm crackling around the whole body.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "model": null,
+      "depends_on": null,
+      "group": "boss",
+      "boss_id": "monster_emperor",
+      "target_height": 230,
+      "frames": [
+        "idle",
+        "attack",
+        "hurt",
+        "special"
+      ],
+      "outputs": [
+        {
+          "path": "assets/bosses/monster_emperor/idle.png",
+          "role": "boss_frame",
+          "frame": "idle",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/monster_emperor/attack.png",
+          "role": "boss_frame",
+          "frame": "attack",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/monster_emperor/hurt.png",
+          "role": "boss_frame",
+          "frame": "hurt",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/monster_emperor/special.png",
+          "role": "boss_frame",
+          "frame": "special",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "path": "assets/bosses/monster_emperor/avatar.png",
+          "role": "avatar",
+          "size": [
+            96,
+            96
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hanoi",
+      "kind": "background",
+      "prompt": "Side-view fighting-game arena: Hanoi Old Quarter street in daytime: narrow colorful tube houses, small shops with awnings, parked motorbikes along the sidewalk, tangled power lines overhead.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "model": null,
+      "depends_on": null,
+      "group": "stage",
+      "outputs": [
+        {
+          "path": "assets/backgrounds/hanoi.png",
+          "role": "background",
+          "size": [
+            1920,
+            1080
+          ]
+        }
+      ]
+    },
+    {
+      "id": "haiphong",
+      "kind": "background",
+      "prompt": "Side-view fighting-game arena: Hai Phong port city street on a warm afternoon: red flamboyant (phoenix) trees in full bloom, French-colonial row houses, harbor cranes in the far distance.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "model": null,
+      "depends_on": null,
+      "group": "stage",
+      "outputs": [
+        {
+          "path": "assets/backgrounds/haiphong.png",
+          "role": "background",
+          "size": [
+            1920,
+            1080
+          ]
+        }
+      ]
+    },
+    {
+      "id": "danang",
+      "kind": "background",
+      "prompt": "Side-view fighting-game arena: Da Nang street at night: a dragon-shaped bridge in the far distance over the river, glowing street lamps, stormy sky with lightning.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "model": null,
+      "depends_on": null,
+      "group": "stage",
+      "outputs": [
+        {
+          "path": "assets/backgrounds/danang.png",
+          "role": "background",
+          "size": [
+            1920,
+            1080
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoian",
+      "kind": "background",
+      "prompt": "Side-view fighting-game arena: Hoi An ancient town street at evening: old yellow-walled houses with wooden shutters, many colorful silk lanterns, warm orange glow.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "model": null,
+      "depends_on": null,
+      "group": "stage",
+      "outputs": [
+        {
+          "path": "assets/backgrounds/hoian.png",
+          "role": "background",
+          "size": [
+            1920,
+            1080
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saigon",
+      "kind": "background",
+      "prompt": "Side-view fighting-game arena: Saigon downtown street at night: tall modern buildings, colorful neon signs made of abstract shapes only, busy wet street with neon reflections.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "model": null,
+      "depends_on": null,
+      "group": "stage",
+      "outputs": [
+        {
+          "path": "assets/backgrounds/saigon.png",
+          "role": "background",
+          "size": [
+            1920,
+            1080
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halong",
+      "kind": "background",
+      "prompt": "Side-view fighting-game arena: Ha Long Bay coastal road: limestone karst islands rising from the sea, dark stormy sky, big waves crashing against the sea wall.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "model": null,
+      "depends_on": null,
+      "group": "stage",
+      "outputs": [
+        {
+          "path": "assets/backgrounds/halong.png",
+          "role": "background",
+          "size": [
+            1920,
+            1080
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weapons_icons",
+      "kind": "icon_sheet",
+      "prompt": "Exactly 6 fantasy arcade sci-fi weapon icons, side view pointing right, left to right: 1) compact blaster pistol; 2) sleek laser gun with a cyan emitter; 3) electric gun with crackling coils; 4) ice gun with frosty crystal barrel; 5) bulky plasma cannon with a glowing magenta core; 6) ornate golden cannon with glowing gold energy.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "model": null,
+      "depends_on": null,
+      "group": "weapons",
+      "frames": [
+        "blaster",
+        "laser_gun",
+        "electric_gun",
+        "ice_gun",
+        "plasma_cannon",
+        "golden_cannon"
+      ],
+      "outputs": [
+        {
+          "path": "assets/weapons/blaster.png",
+          "role": "icon",
+          "frame": "blaster",
+          "size": [
+            32,
+            32
+          ]
+        },
+        {
+          "path": "assets/weapons/laser_gun.png",
+          "role": "icon",
+          "frame": "laser_gun",
+          "size": [
+            32,
+            32
+          ]
+        },
+        {
+          "path": "assets/weapons/electric_gun.png",
+          "role": "icon",
+          "frame": "electric_gun",
+          "size": [
+            32,
+            32
+          ]
+        },
+        {
+          "path": "assets/weapons/ice_gun.png",
+          "role": "icon",
+          "frame": "ice_gun",
+          "size": [
+            32,
+            32
+          ]
+        },
+        {
+          "path": "assets/weapons/plasma_cannon.png",
+          "role": "icon",
+          "frame": "plasma_cannon",
+          "size": [
+            32,
+            32
+          ]
+        },
+        {
+          "path": "assets/weapons/golden_cannon.png",
+          "role": "icon",
+          "frame": "golden_cannon",
+          "size": [
+            32,
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "id": "items_icons",
+      "kind": "icon_sheet",
+      "prompt": "Exactly 6 arcade power-up item icons, left to right: 1) heal: red heart-shaped health capsule; 2) energy: glowing blue energy crystal; 3) speed: winged boot with a lightning bolt; 4) shield: glowing round energy shield; 5) damage: red fist wrapped in flame; 6) score: shiny gold coin with a star.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "model": null,
+      "depends_on": null,
+      "group": "items",
+      "frames": [
+        "heal",
+        "energy",
+        "speed",
+        "shield",
+        "damage",
+        "score"
+      ],
+      "outputs": [
+        {
+          "path": "assets/items/heal.png",
+          "role": "icon",
+          "frame": "heal",
+          "size": [
+            32,
+            32
+          ]
+        },
+        {
+          "path": "assets/items/energy.png",
+          "role": "icon",
+          "frame": "energy",
+          "size": [
+            32,
+            32
+          ]
+        },
+        {
+          "path": "assets/items/speed.png",
+          "role": "icon",
+          "frame": "speed",
+          "size": [
+            32,
+            32
+          ]
+        },
+        {
+          "path": "assets/items/shield.png",
+          "role": "icon",
+          "frame": "shield",
+          "size": [
+            32,
+            32
+          ]
+        },
+        {
+          "path": "assets/items/damage.png",
+          "role": "icon",
+          "frame": "damage",
+          "size": [
+            32,
+            32
+          ]
+        },
+        {
+          "path": "assets/items/score.png",
+          "role": "icon",
+          "frame": "score",
+          "size": [
+            32,
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "id": "title_art",
+      "kind": "art",
+      "prompt": "Title screen key art: {HERO}, skating forward toward the viewer's right with a blazing golden energy aura; behind him the dark silhouettes of six giant monster bosses (a crowned spider, an armored crab, an electric mantis shrimp, a fortress snail, a kraken with a crown, a towering armored sea-monster emperor); a Vietnamese city skyline at sunset. Keep the top-center area relatively clear and simple for a game logo.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "model": null,
+      "depends_on": null,
+      "group": "ui",
+      "outputs": [
+        {
+          "path": "assets/ui/title_art.png",
+          "role": "art",
+          "size": [
+            1920,
+            1080
+          ]
+        }
+      ]
+    },
+    {
+      "id": "victory_art",
+      "kind": "art",
+      "prompt": "Victory screen art: {HERO}, celebrating with a fist raised on a rooftop at dawn over a Vietnamese city, defeated cartoon monsters fleeing comically in the background.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "model": null,
+      "depends_on": null,
+      "group": "ui",
+      "outputs": [
+        {
+          "path": "assets/ui/victory_art.png",
+          "role": "art",
+          "size": [
+            1920,
+            1080
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ending_art",
+      "kind": "art",
+      "prompt": "Ending screen art: peaceful Ha Long Bay at sunrise, {HERO}, standing on a rock seen from behind and side, looking out at the calm sea, warm golden light, limestone karst islands.",
+      "size": "1536x1024",
+      "quality": "medium",
+      "background": "opaque",
+      "model": null,
+      "depends_on": null,
+      "group": "ui",
+      "outputs": [
+        {
+          "path": "assets/ui/ending_art.png",
+          "role": "art",
+          "size": [
+            1920,
+            1080
+          ]
+        }
+      ]
+    }
+  ]
+}
